@@ -46,3 +46,10 @@ The social preview uses `/assets/social-preview.jpg`. Once you choose the produc
 This package is ready for your own Vercel deployment. It has not been deployed to Vercel automatically.
 
 Vercel deployment documentation: https://vercel.com/docs/builds/configure-a-build
+
+## Tracker pages
+
+- `/trackers` introduces both products. `/quran-tracker` and `/qaidah-tracker` contain the product details and sample galleries.
+- The Quran Tracker links to the existing QuranSkool MailerLite signup for the free weekly planner. The Qaidah Tracker links to the QuranSkool email for ordering enquiries. To enable hosted checkout, update the ordering link and its supporting text in `qaidah-tracker.html`.
+- Only the selected page previews are in `assets/trackers/`. The full PDFs are delivered separately.
+- Use a Vercel preview deployment to check the extensionless routes. Vercel serves them using the existing `cleanUrls` setting in `vercel.json`.
