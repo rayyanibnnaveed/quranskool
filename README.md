@@ -31,7 +31,7 @@ Run `python -m http.server 3000` in this folder, then open http://localhost:3000
 
 All signup buttons link to https://www.skool.com/the-quran-skool-1322/.
 
-Edit the course wording, offer, and FAQ answers in `index.html`. The £20 price is explicitly for the first month; ongoing pricing was not specified in the Carrd source. Confirm the live offer and teacher biography before launching. No class day or time was included because the source does not specify one.
+Edit the course wording, offer, and FAQ answers in `index.html`. The founding membership is £20 per month after a 7-day free trial. Confirm the live offer and teacher biography before launching. No class day or time was included because the source does not specify one.
 
 Change the palette and typography at the top of `styles.css`. Fonts are served by Google Fonts, with local system fallbacks if unavailable. Images are included locally in `assets/`.
 
